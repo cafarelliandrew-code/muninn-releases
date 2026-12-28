@@ -1,0 +1,27 @@
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Muninn</title>
+        <item>
+            <title>2.2.6</title>
+            <pubDate>Mon, 28 Dec 2026 15:21:45 -0500</pubDate>
+            <sparkle:version>26</sparkle:version>
+            <sparkle:shortVersionString>2.2.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="plain-text"><![CDATA[Muninn 2.2.6
+- Opens the menu bar icon immediately while starting up
+- Simplifies the menu bar and adds Check for Updates to Settings
+- Makes the listening waveform react faster when you speak
+]]></description>
+            <enclosure url="https://github.com/cafarelliandrew-code/muninn-releases/releases/download/regular-mac-2.2.6-26/Muninn-2.2.6-26-mac.zip" length="856655509" type="application/octet-stream" sparkle:edSignature="MmFsFWtOO8iSudhQGwM2bZE9KRWoQaI6ghuORQHXEeSOgkqRevWMOmkyFF8XmGukyw86bv26oWwX4ukN7H6xBg=="></enclosure>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/cafarelliandrew-code/muninn-releases/releases/download/regular-mac-2.2.6-26/Muninn26-25.delta" sparkle:deltaFrom="25" length="284590" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976240" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="VyTM60iKI2MXu7GfL7jkhRiIzJiHGi655iqMERxec5esOxlaUxEl/Q13ITaysd4nsx/vrMOc9iqAkiAXmFLuBQ=="></enclosure>
+            </sparkle:deltas>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: 74d5mH37c95U6O/JJrhgbK3F2TXLJ7CgjRndOG9VvmjODf3PQEqjnEE5y7Kkx+Ev3a/2ncjXdISCRXn6Z5ZdBA==
+length: 1935
+-->
