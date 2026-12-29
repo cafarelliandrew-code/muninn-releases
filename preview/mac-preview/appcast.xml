@@ -1,10 +1,25 @@
-<?xml version="1.0" encoding="UTF-8" standalone="yes"?><!-- sparkle-sign-warning:
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
 --><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>Muninn Preview</title>
+        <item>
+            <title>2.2.7</title>
+            <pubDate>Tue, 29 Dec 2026 11:29:12 -0500</pubDate>
+            <sparkle:version>27</sparkle:version>
+            <sparkle:shortVersionString>2.2.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="plain-text"><![CDATA[Muninn Preview 2.2.7
+- Shows the dictation pill as soon as you press Control–Command
+- Keeps active dictation holds running across transient event-tap glitches and adds non-PII persistent diagnostics
+- Uses offline Mac speech standby for long dictations while the local model finishes preparing
+- Adds Check for Updates to the menu bar and Settings
+]]></description>
+            <enclosure url="https://github.com/cafarelliandrew-code/muninn-releases/releases/download/preview-mac-2.2.7-27/Muninn-Preview-2.2.7-27-mac.zip" length="4199585" type="application/octet-stream" sparkle:edSignature="UCVR6XCa4mJRuCV23herJh5Srxbu3uKP+69pHFW6+XyYJDffuOEOnDIbefXQD7FMCzH2F+kgRDSvPr+jM6jvCQ=="></enclosure>
+        </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 4pEO/t42CzvIJhwEJ/dmS9zdFJ14PvnByBpBg3Dkcj/14gUc1VGHnkxbGF4JtVA3h7moWzqTRt1V2pLRD2+cAw==
-length: 452
+edSignature: OOHG3tEhvvdAcHQwdsYbrcsw+aqJuHwdsOTFxcaHcvido8pWFVilgLP3ALo8w48oX2GueVqjbOmtRP2c0OJZBA==
+length: 1604
 -->
