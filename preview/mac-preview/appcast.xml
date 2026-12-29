@@ -6,6 +6,24 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Muninn Preview</title>
         <item>
+            <title>2.2.9</title>
+            <pubDate>Tue, 29 Dec 2026 12:16:28 -0500</pubDate>
+            <sparkle:version>29</sparkle:version>
+            <sparkle:shortVersionString>2.2.9</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="plain-text"><![CDATA[Muninn Preview 2.2.9
+• The waveform travels more slowly while the newest bar stays responsive.
+• Softer speech and louder syllables have more room to look different. Recording volume is unchanged.
+• Includes the cleaner menu, line-end spacing and shortcut fixes from 2.2.8.
+]]></description>
+            <enclosure url="https://github.com/cafarelliandrew-code/muninn-releases/releases/download/preview-mac-2.2.9-29/Muninn-Preview-2.2.9-29-mac.zip" length="4204817" type="application/octet-stream" sparkle:edSignature="vD1WsgDVULpsYU8xOIGWkA+CqqG3HZimW6w6fqCOuVdb5vtVmC3qVxlI2j5XnIX1DVRfxRZ3lAhtm2r8owiGDA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/cafarelliandrew-code/muninn-releases/releases/download/preview-mac-2.2.9-29/Muninn-Preview-29-28.delta" sparkle:deltaFrom="28" length="209310" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976240" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="zqso6KxuWmRmVBtDbuSqp+zYo9HMNLP7XwxmuTwW7HOAAtSVK2VqmYlyBn221+J43/7qgjXSFTNNQKpX3u48Dg=="/>
+                <enclosure url="https://github.com/cafarelliandrew-code/muninn-releases/releases/download/preview-mac-2.2.9-29/Muninn-Preview-29-27.delta" sparkle:deltaFrom="27" length="299022" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976240" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="tqE8jIZ/ddLyuwMH0EJJE3lZehUHnC2v9ktmAX5qe9EBaPm2EM1TxxGB/G/opQ8//xG0d2jfkQ8H44DzZGchCA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>2.2.8</title>
             <pubDate>Tue, 29 Dec 2026 11:59:54 -0500</pubDate>
             <sparkle:version>28</sparkle:version>
@@ -41,6 +59,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: ZpfVWwngL6HGZUBAZJMXBFwfQr9A4L1cMk7LKasbek+wISTDTX+P1JMagyF/YC7iyOuSk5lZQTsmBM4g+fg7Cg==
-length: 3186
+edSignature: 3w/KUzO/uwrylz2voCQYdqzRnizhHGI5rgsRIkZ4DVHMW0w0ZXg50zTILwL6+AeObTPBBig+X4E0YA/4qJ70Ag==
+length: 5216
 -->
