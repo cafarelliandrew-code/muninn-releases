@@ -4,6 +4,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Muninn</title>
         <item>
+            <title>2.2.11</title>
+            <pubDate>Wed, 30 Dec 2026 15:12:48 -0500</pubDate>
+            <sparkle:version>31</sparkle:version>
+            <sparkle:shortVersionString>2.2.11</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="plain-text"><![CDATA[Muninn 2.2.11
+- Adds optional Recall local transcript search (off by default in Settings)
+- Fixes Safari and WebKit clipboard copies so dictation pastes cleanly
+- Keeps closed dashboard ready for quick reopens and improves capture recovery
+]]></description>
+            <enclosure url="https://github.com/cafarelliandrew-code/muninn-releases/releases/download/regular-mac-2.2.11-31/Muninn-2.2.11-31-mac.zip" length="857443070" type="application/octet-stream" sparkle:edSignature="4TavdntZ21tc75n6K4cl3Z5pf4MZvSnks5MZ/97hkNwsDGJXfdwdczkteuVW/75l6FYIF/1pa9g1QOgMIbibCQ=="></enclosure>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/cafarelliandrew-code/muninn-releases/releases/download/regular-mac-2.2.11-31/Muninn31-29.delta" sparkle:deltaFrom="29" length="1514526" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976240" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="csIoULiyXh6HTMFm5Ag1F88KBGCOkMBeOtRZ1jn1PQpIphG5NCXSALOv4H57OeCJGM38/Mw0CFeSXv3KfstyBg=="></enclosure>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>2.2.9</title>
             <pubDate>Tue, 29 Dec 2026 12:29:44 -0500</pubDate>
             <sparkle:version>29</sparkle:version>
@@ -41,6 +58,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 9KetwqA/L+hpGuds8njHhDfSWjqTx2FQF95iApHmHErFomqnM80pGNHnmTh/q0kKn0EYT82DzyDuDFJGhtS2DA==
-length: 3701
+edSignature: VCFMN43AxxqZyPE7Uv4nWWLIl1J/L9VN+EkNQA2AnjL4wOOBhA2QcPWG+Do/qxbE2cGuXaYsj/o9qR8djaBWAQ==
+length: 5262
 -->
